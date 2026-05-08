@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HTML Audio, Video & iFrame</title>
+  </head>
+  <body>
+    <!-- Task 1: Audio Player -->
+    <audio controls preload="metadata">
+      <source src="./mixkit-hard-big-horse-snort-80.wav" type="audio/wav" />
+      <source src="./mixkit-hard-big-horse-snort-80.ogg" type="audio/ogg" />
+      Your browser dose not support the audio element
+    </audio>
+
+    <hr />
+
+    <!-- Task 2: Video Player -->
+    <video controls width="200" preload="none" poster="./images.jpg">
+      <source
+        src="./The BMW M5 series is a high-performance luxury sedan designed by BMWs M division, known for ble.mp4"
+        type="video/mp4"
+      />
+      <source
+        src="./The BMW M5 series is a high-performance luxury sedan designed by BMWs M division, known for ble.webm"
+        type="video/webm"
+      />
+      Your browser dose not support the video tag
+    </video>
+
+    <hr />
+
+    <!-- Task 3: Youtube Embed -->
+    <iframe
+      loading="lazy"
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/1_ES3PpbKM0?si=CVy1MlcPuq_-3Ty6"
+      title="YouTube video player"
+      frameborder="0"
+      allow="
+        accelerometer;
+        autoplay;
+        clipboard-write;
+        encrypted-media;
+        gyroscope;
+        picture-in-picture;
+        web-share;
+      "
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+
+    <hr />
+
+    <!-- Task 4 -->
+    <!--
+Q1: What is the purpose of preload?
+Answer:
+preload attribute browser ko batata hai ke media file (audio/video) ka kitna hissa pehle load karna hai jab tak user play na kare.
+Iska main purpose performance aur loading behavior control karna hota hai.
+
+----------------------------------------------------
+
+Q2: Difference between preload="none" and preload="auto"?
+
+Answer:
+- preload="none":
+  Browser media file ko bilkul bhi pehle load nahi karta jab tak user play na kare.
+  → Bandwidth save hoti hai aur page fast load hota hai.
+
+- preload="auto":
+  Browser media file ko automatically pehle hi download kar sakta hai.
+  → Playback fast hoti hai lekin zyada data use hota hai.
+-->
+  </body>
+</html>
